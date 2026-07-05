@@ -1,0 +1,11 @@
+use conversions
+use io
+
+myString = "312"
+myInt = 435
+
+myNewString = intToString(myInt)
+myNewInt = stringToInt(myString)
+
+println(myNewString)
+puts myNewInt

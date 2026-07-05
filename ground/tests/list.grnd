@@ -1,0 +1,15 @@
+# A cool list
+setlist &favWords "hello" "there" "general"
+listappend &favWords "kenobi"
+println $favWords
+
+set &count 0
+set &passedThrough true
+
+@jmpbck
+getlistat &favWords $count &tmp
+println $tmp
+add $count 1 &count
+getlistsize &favWords &tmp2
+inequal $count $tmp2 &tmp3
+if $tmp3 %jmpbck

@@ -1,0 +1,2 @@
+setlist &dat 1 2 3 "Hi!"
+error "Hello" $dat 1

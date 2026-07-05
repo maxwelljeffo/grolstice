@@ -1,0 +1,9 @@
+@begin
+print "Do you like cheese? "
+input &userIn
+equal $userIn "yes" &cond
+if $cond %end
+println "That's sad"
+jump %begin
+@end
+println "Yay! I do too"

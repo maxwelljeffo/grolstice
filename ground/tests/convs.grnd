@@ -1,0 +1,11 @@
+tostring 32 &str
+stoi "12" &int
+stod "3.14" &dou
+itoc 353 &chr
+ctoi 'a' &it2
+
+println $str
+println $int
+println $dou
+println $chr
+println $it2

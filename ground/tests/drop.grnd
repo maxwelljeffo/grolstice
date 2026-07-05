@@ -1,0 +1,4 @@
+set &x "dingus"
+println $x
+drop &x
+println $x

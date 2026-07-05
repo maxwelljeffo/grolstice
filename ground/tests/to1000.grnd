@@ -1,0 +1,9 @@
+set &var 0
+println "dingle"
+@jump
+add 1 $var &var
+println $var
+equal $var 1000000 &cond
+if $cond %end
+jump %jump
+@end

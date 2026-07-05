@@ -1,0 +1,2 @@
+use "lib"
+call !lib_PrintHello &tmp

@@ -1,0 +1,23 @@
+def input(string msg) string {
+    retval = ""
+    ground {
+        print $msg
+        input &retval
+    }
+    return retval
+}
+
+def print(string msg) string {
+    ground {
+        print $msg
+    }
+    return msg
+}
+
+def println(string msg) string {
+    ground {
+        println $msg
+    }
+    return msg
+}
+
